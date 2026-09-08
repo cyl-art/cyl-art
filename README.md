@@ -1,6 +1,6 @@
 ## Greetings, I'm Naryna Azizpour
 
-I'm a Computer Science student at the University of Chicago, passionate about finding creative solutions to real-world problems. My journey in the world of technology has exposed me to a diverse set of skills and tools.
+I'm a CS graduate from the University of Chicago, passionate about finding creative solutions to real-world problems. My journey in the world of technology has exposed me to a diverse set of skills and tools.
 
 **A glimpse into my toolkit:**
 
