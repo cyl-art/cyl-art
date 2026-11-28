@@ -36,6 +36,6 @@ Here are some ways to connect with me:
 📧 **Email:** [naryna2004@gmail.com](mailto:naryna2004@gmail.com)<br>
 📱 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/naryna-azizpour)
 
-### Fun with Code: Programming Jokes
+### Fun with code: programming jokes
 
 ![Jokes Card](https://readme-jokes.vercel.app/api?hideBorder&theme=gruvbox)
