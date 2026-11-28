@@ -9,6 +9,9 @@ I'm a CS graduate from the University of Chicago, passionate about finding creat
 ![C](https://img.shields.io/badge/C-Advanced-brightgreen)
 ![R](https://img.shields.io/badge/R-Advanced-brightgreen)
 ![C++](https://img.shields.io/badge/C++-Intermediate-yellow)
+![Java](https://img.shields.io/badge/Java-Intermediate-yellow)
+![Go](https://img.shields.io/badge/Go-Intermediate-yellow)
+![Rust](https://img.shields.io/badge/Rust-Intermediate-yellow)
 
 #### Web and App Development:
 ![Django](https://img.shields.io/badge/Django-Experienced-orange)
