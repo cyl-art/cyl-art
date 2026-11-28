@@ -1,4 +1,4 @@
-## Greetings, I'm Naryna Azizpour
+## Greetings, I'm Naryna
 
 I'm a CS graduate from the University of Chicago, passionate about finding creative solutions to real-world problems. My journey in the world of technology has exposed me to a diverse set of skills and tools.
 
@@ -35,6 +35,6 @@ Here are some ways to connect with me:
 
 Feel free to reach out through any of these channels!
 
-### Fun with Code: Programming Jokes and Chuckles
+### Fun with Code: Programming Jokes
 
 ![Jokes Card](https://readme-jokes.vercel.app/api?hideBorder&theme=gruvbox)
