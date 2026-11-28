@@ -1,8 +1,8 @@
 ## Greetings, I'm Naryna
 
-I'm a CS graduate from the University of Chicago, passionate about finding creative solutions to real-world problems. My journey in the world of technology has exposed me to a diverse set of skills and tools.
+I graduated from the University of Chicago, where I developed a passion for building scalable systems and solving complex technical challenges. I enjoy designing reliable software, continuously learning new technologies, and collaborating with others to build products that make a meaningful impact.
 
-**A glimpse into my toolkit:**
+### A glimpse into my toolkit
 
 #### Programming Languages:
 ![Python](https://img.shields.io/badge/Python-Advanced-brightgreen)
